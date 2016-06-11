@@ -1,2 +1,2 @@
-# URDAD
+# Overview
 The Use-Case, Responsibility-Driven Analysis and Design Method (URDAD) is a services-contracts based analysis and design method generating a technology and software architecture neutral "Platform Independent Model" (PIM). It is supported by a domain-specific language, documentation generation tool for Magicdraw-based UML modeling, Java-based tools for specifying contracts and writing mock objects and so on.
